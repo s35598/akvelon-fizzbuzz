@@ -1,5 +1,3 @@
-using FizzBuzz;
-
 namespace FizzBuzz.Tests;
 
 /// <summary>Unit tests for <see cref="FizzBuzzDetector"/>.</summary>
